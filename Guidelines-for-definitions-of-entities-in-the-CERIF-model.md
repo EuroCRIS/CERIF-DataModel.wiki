@@ -3,4 +3,4 @@
 
 Where a part comes from a single external source, add reference to that source.
 
-When a corresponding CERIF RDF element is published, add the URI in the definition too. (Specify a syntax for that.)
+When a corresponding CERIF RDF class is published, add the URI in the definition too. (Specify a syntax for that.)
